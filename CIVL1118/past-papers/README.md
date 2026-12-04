@@ -206,7 +206,7 @@ Reference: Lecture 2.
 | # | Source | Question description | Status | Priority status |
 | ---: | --- | --- | --- | --- |
 | 1 | [2024 Dec, Q3(ii)](CIVL1113-2024-dec-mechanics.pdf#page=3) | Calculate the column end displacement at the allowable load. | Not solved | true: 2 |
-| 2 | [2023 Dec, Q3(b)(ii)](CIVL1113-2023-dec-mechanics.pdf#page=3) | Calculate column shortening at the allowable load obtained from Euler buckling. | Not solved | false |
+| 2 | [2023 Dec, Q3(b)(ii)](CIVL1113-2023-dec-mechanics.pdf#page=3) | Calculate column shortening at the allowable load obtained from Euler buckling. | Solved | false |
 | 3 | [2019 May, Q2(b)](CIVL1113-2019-may-mechanics.pdf#page=1) | Find elongation of the two suspension wires under the beam's gravity load. | Not solved | false |
 | 4 | [2019 May, Q3(d-e)](CIVL1113-2019-may-mechanics.pdf#page=2) | Find the brace contraction, then use rigid-beam kinematics to obtain end displacement when beam bending stiffness is infinite. | Not solved | true: 3, 8 |
 | 5 | [2017 Dec, Q2(a)(ii)](CIVL1113-2017-dec-mechanics.pdf#page=1) | Calculate displacements of the free end and loaded junction of a two-material axial bar. | Not solved | false |
