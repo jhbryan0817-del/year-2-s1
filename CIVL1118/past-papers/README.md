@@ -116,7 +116,7 @@ Reference: Lecture 9.
 | # | Source | Question description | Status | Priority status |
 | ---: | --- | --- | --- | --- |
 | 1 | [2026 May, Q2(b)(i)](CIVL1113-2026-may-mechanics.pdf#page=2) | Transform the plane-stress state to a 45-degree counterclockwise rotated element. | Solved | true: 2, 3, 4, 8, 9, 17 |
-| 2 | [2025 Dec, Q2(b)(i)](CIVL1113-2025-dec-mechanics.pdf#page=2) | Transform the given plane-stress state to a 60-degree counterclockwise orientation. | Not solved | false |
+| 2 | [2025 Dec, Q2(b)(i)](CIVL1113-2025-dec-mechanics.pdf#page=2) | Transform the given plane-stress state to a 60-degree counterclockwise orientation. | Solved | false |
 | 3 | [2025 May, Q2(b)(i)](CIVL1113-2025-may-mechanics.pdf#page=2) | Transform the plane-stress element through 30 degrees counterclockwise. | Not solved | false |
 | 4 | [2024 Dec, Q2(b)(i)](CIVL1113-2024-dec-mechanics.pdf#page=2) | Transform the given plane-stress state to an element rotated 45 degrees counterclockwise. | Not solved | false |
 | 5 | [2024 May, Q2(b)(i)](CIVL1113-2024-may-mechanics.pdf#page=2) | Find principal tensile/compressive stresses and the direction of the principal compressive stress. | Not solved | false |
