@@ -302,7 +302,7 @@ Reference: Lectures 9–10.
 | # | Source | Question description | Status | Priority status |
 | ---: | --- | --- | --- | --- |
 | 1 | [2026 May, Q2(b)(ii)](CIVL1113-2026-may-mechanics.pdf#page=2) | Check von Mises safety of the specified plane-stress point. | Solved | true: 2, 3, 4, 5 |
-| 2 | [2025 Dec, Q2(b)(ii)](CIVL1113-2025-dec-mechanics.pdf#page=2) | Evaluate von Mises safety of the plane-stress point. | Not solved | false |
+| 2 | [2025 Dec, Q2(b)(ii)](CIVL1113-2025-dec-mechanics.pdf#page=2) | Evaluate von Mises safety of the plane-stress point. | Solved | false |
 | 3 | [2025 May, Q2(b)(ii)](CIVL1113-2025-may-mechanics.pdf#page=2) | Check von Mises safety of the given stress state using its yield strength. | Not solved | false |
 | 4 | [2024 Dec, Q2(b)(ii)](CIVL1113-2024-dec-mechanics.pdf#page=2) | Check von Mises safety of the plane-stress point against the given yield strength. | Not solved | false |
 | 5 | [2024 May, Q2(b)(ii)](CIVL1113-2024-may-mechanics.pdf#page=2) | Check the given plane-stress state using the von Mises criterion and the allowable equivalent stress. | Not solved | false |
