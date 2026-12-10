@@ -245,7 +245,7 @@ Reference: Lecture 12.
 | 4 | [2012 Dec, Q2(b)](CIVL1113-2012-dec-mechanics.pdf#page=3) | Find the prop reaction of a propped cantilever by enforcing zero vertical movement at B. | Not solved | false |
 | 5 | [2012 May, Q2(a-c)](CIVL1113-2012-may-mechanics.pdf#page=3) | Find reactions, derive the entire elastic curve by Macaulay's method, and choose the point load that makes midspan deflection zero. | Not solved | true: 8 |
 | 6 | [2011 May, Q2(a-c)](CIVL1113-2011-may-mechanics.pdf#page=3) | Find cantilever reactions, derive the elastic curve by the differential-equation method, and evaluate end deflections. | Not solved | false |
-| 7 | [2010 May, Q1(a-d)](CIVL1113-2010-may-mechanics.pdf#page=2) | Find reactions, derive the deflection curve of a cantilever under linearly varying load, and obtain end deflections and rotations. | Not solved | false |
+| 7 | [2010 May, Q1(a-d)](CIVL1113-2010-may-mechanics.pdf#page=2) | Find reactions, derive the deflection curve of a cantilever under linearly varying load, and obtain end deflections and rotations. | Solved | false |
 | 8 | [2009 May, Q1(a-c)](CIVL1113-2009-may-mechanics.pdf#page=2) | Find reactions, form a Macaulay bending-moment expression, and calculate deflection at C. | Not solved | false |
 
 ## Coupled-member deflection and compatibility
